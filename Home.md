@@ -1,1 +1,1 @@
-# The First Task in Digital Arts
+# The First Task
